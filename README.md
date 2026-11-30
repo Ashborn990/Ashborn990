@@ -1,6 +1,6 @@
-### Hi there, I'm [Durgesh Samariya](https://durgeshsamariya.github.io) 👋
+### Hi there, I'm [Kunal Lohar](https://github.com/Ashborn990) 👋
 
-I completed my PhD in Machine Learning from [Federation University](https://federation.edu.au), Australia. Apart from that, I am a seasonal ML developer who loves writing articles (on Machine Learning, Data Science, Productivity and PhD Tips) and contributing to open source.
+Computer Science graduate focused on Java Full Stack Development, with hands-on project experience in building web applications using React.js, JavaScript and Java. Familiar with Spring Boot, REST APIs, JDBC, SQL and database integration using MySQL and MongoDB. Good understanding of OOP concepts, frontend-backend communication and application development. Seeking an entry-level Java Developer or Full Stack Developer role to apply technical knowledge and grow as a software developer.
 
 **My Research Interest**:
 - Outlying Aspect Mining
