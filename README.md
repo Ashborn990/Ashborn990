@@ -56,8 +56,15 @@ Currently enhancing my Java Full Stack Development skills and seeking opportunit
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
+### 📚 Core Concepts
+- Object-Oriented Programming (OOP)
+- Collections Framework
+- Exception Handling
+- DBMS
+- CRUD Operations
+- Client-Server Architecture
 ---
 
 ## 🚀 Featured Projects
