@@ -1,95 +1,200 @@
-### Hi there, I'm [Kunal Lohar](https://github.com/Ashborn990) 👋
-
-Computer Science graduate focused on Java Full Stack Development, with hands-on project experience in building web applications using React.js, JavaScript and Java. Familiar with Spring Boot, REST APIs, JDBC, SQL and database integration using MySQL and MongoDB. Good understanding of OOP concepts, frontend-backend communication and application development. Seeking an entry-level Java Developer or Full Stack Developer role to apply technical knowledge and grow as a software developer.
-
-**My Research Interest**:
-- Outlying Aspect Mining
-- Classification
-- Clustering
-- Anomaly Detection
-- Similarity Measure
-
- **I am open to**:
-
-- any collaboration work,
-- machine learning projects(development or research),
-- research internships and
-- available to become a reviewer or PC member for Machine Learning/Data mining journals or conferences.
-
-## Skills:
-
-#### Languages:
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)&nbsp;
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)&nbsp;
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-
-#### ML/DL
-
-![Tensorflow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)&nbsp;
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)&nbsp;
-![Fast API](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)&nbsp;
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)&nbsp;
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)&nbsp;
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-
-#### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-
-#### Tools and Technologies
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-<!-- ![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)&nbsp;
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)&nbsp; -->
-
-#### IDEs
-
-![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)&nbsp;
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)&nbsp;
-![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
-![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white)&nbsp;
+# Hi there, I'm Kunal Lohar 👋
 
 
-## Connect with me:
 
-<p align = "center">
+**Java Full Stack Developer | Computer Science Graduate | Software Development Enthusiast**
 
-[<img src="https://img.shields.io/badge/kaggle-%2312100E.svg?&style=for-the-badge&logo=kaggle&logoColor=white&color=black" />](https://www.kaggle.com/themlphdstudent)
-[<img src ="https://img.shields.io/badge/website-%23.svg?&style=for-the-badge&logo=www&logoColor=white%22&color=black">](https://durgeshsamariya.github.io)
-[<img src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white&color=black" />](https://twitter.com/themlphdstudent) 
-[<img src="https://img.shields.io/badge/linkedin-%2312100E.svg?&style=for-the-badge&logo=linkedin&logoColor=white&color=black" />](https://www.linkedin.com/in/durgeshsamariya/)
-[<img src="https://img.shields.io/badge/medium-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white&color=black" />](https://medium.com/@themlphdstudent)
-[<img src="https://img.shields.io/badge/instagram-%2312100E.svg?&style=for-the-badge&logo=instagram&logoColor=white&color=black" />](https://instagram.com/themlphdstudent)
-</p>
+I'm a Computer Science graduate focused on Java Full Stack Development, with hands-on project experience building web applications using React.js, JavaScript, and Java.
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=durgeshsamariya&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Durgesh's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgeshsamariya&layout=compact&theme=buefy&hide_border=true" /></a> |
-| ------------- | ------------- |
+I have a good understanding of OOP concepts, frontend-backend communication, REST APIs, JDBC, SQL, and database integration using MySQL and MongoDB. I'm passionate about developing web applications, solving programming problems, and continuously improving my technical skills.
 
-<!-- 
-----
-[<img src="https://github-profile-trophy.vercel.app/?username=durgeshsamariya&row=2&column=3" />](https://github.com/ryo-ma/github-profile-trophy)
-[<img src="https://github-readme-stats.vercel.app/api?username=durgeshsamariya&theme=algolia&count_private=true&include_all_commits=true&show_icons=true" />](https://github.com/anuraghazra/github-readme-stats)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=durgeshsamariya&theme=dark)](https://github.com/DenverCoder1/github-readme-streak-stats)
-[![Durgesh's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=themlphdstudent&theme=algolia&hide=Jupyter&layout=compact&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
- -->
+Currently enhancing my Java Full Stack Development skills and seeking opportunities as an **Entry-Level Java Developer or Full Stack Developer**.
 
-<!--
-**themlphdstudent/themlphdstudent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 Working on strengthening my Java Full Stack Development skills.
+- 🌱 Learning and practicing Spring Boot, Hibernate, and backend development.
+- 💻 Interested in building practical and user-friendly web applications.
+- 👯 Open to collaborating on Java and Full Stack Development projects.
+- 💬 Ask me about Java, OOP, React.js, JavaScript, SQL, and REST APIs.
+- 🎯 Aspiring to grow as a software developer.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+\
+
+
+### 🎨 Frontend Development
+
+
+
+
+
+\
+
+
+### ⚙️ Backend Development
+
+
+
+
+
+
+\
+
+
+### 🗄️ Databases
+
+
+\
+
+
+### 🧰 Developer Tools
+
+
+
+
+
+\
+
+
+### 📚 Core Concepts
+
+- Object-Oriented Programming (OOP)
+- Collections Framework
+- Exception Handling
+- Database Management Systems (DBMS)
+- CRUD Operations
+- Client-Server Architecture
+
+---
+
+## 🚀 Featured Projects
+
+### 🎬 MovieMate – Full-Stack Movie Ticket Booking Application
+
+A full-stack web application that allows users to browse movies, explore cinemas, view showtimes, and book movie tickets.
+
+**Technologies:** React.js, Java, Spring Boot, MySQL, MongoDB, JavaScript, REST APIs
+
+- Developed a movie ticket booking application with movie browsing, cinema selection, showtime viewing, and seat booking.
+- Integrated React.js frontend with Spring Boot backend using REST APIs and Fetch API.
+- Implemented user registration and login with BCrypt password hashing and HTTP session-based authentication.
+- Used MySQL for user accounts and MongoDB for movies, cinemas, showtimes, and bookings.
+- Implemented interactive seat selection, dynamic pricing, and booking validation to prevent duplicate bookings.
+
+🔗 [View MovieMate on GitHub](https://github.com/Ashborn990/MovieMate)
+
+### 💱 Currency Converter
+
+A React-based application that converts currencies using exchange rate information from an external API.
+
+**Technologies:** React.js, JavaScript, Exchange Rate API
+
+- Developed a currency conversion application with dynamic currency selection.
+- Integrated an external API to retrieve exchange rate information.
+- Implemented conversion calculations, input validation, and error handling.
+
+### 🩺 Liver Disease Prediction Model
+
+A team-based machine learning project focused on predicting the possibility of liver disease.
+
+**Technologies:** React.js, HTML, CSS, JavaScript, Python, Flask, Machine Learning
+
+- Collaborated with a team of four to develop a machine learning-based prediction application.
+- Contributed to frontend UI development and implementation.
+- Assisted with data preprocessing and integration of the trained prediction model.
+
+---
+
+## 📚 Technical Training
+
+**Java Full Stack Development | Destination Career | Bengaluru, Karnataka**
+
+*July 2026 – Present*
+
+- Applied Core Java concepts, including OOP principles, Collections Framework, and Exception Handling.
+- Implemented backend functionality using JDBC, Servlets, JSP, Spring Boot, Spring Web, and REST APIs.
+- Worked with MySQL and MongoDB for database connectivity, CRUD operations, and data management.
+- Developed frontend interfaces using HTML, CSS, JavaScript, and React.js.
+- Practiced frontend-backend integration and end-to-end application development.
+
+---
+
+## 💼 Professional Experience
+
+**Technical Operations Associate | Dash Technologies Inc.**
+
+*Ahmedabad, Gujarat | January 2025 – September 2025*
+
+- Analysed client requirements and technical job descriptions to identify suitable candidate profiles.
+- Screened technical resumes and coordinated with clients and candidates throughout the recruitment process.
+- Managed candidate records, documentation, and recruitment status reports while ensuring accuracy and timely follow-ups.
+
+---
+
+## 🎓 Education
+
+**B.Tech – Computer Science and Engineering**
+
+Parul University, Vadodara, Gujarat | 2021–2025
+
+CGPA: 7.90/10
+
+**Class XII – RBSE**
+
+Noble School, Falna, Rajasthan | 2019–2021
+
+Percentage: 96.20%
+
+**Class X – RBSE**
+
+Delhi Convent School, Sadri, Rajasthan | 2019
+
+Percentage: 83.50%
+
+---
+
+## 📜 Certifications
+
+- Basic SQL – HackerRank
+
+---
+
+## 🤝 Areas of Interest
+
+- Java Application Development
+- Full Stack Web Development
+- Backend Development
+- REST API Development
+- Database Management
+- Software Engineering
+
+I'm open to:
+
+- Collaborative software development projects.
+- Java and Full Stack Development opportunities.
+- Learning and working with new technologies.
+- Contributing to meaningful real-world applications.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Ashborn990&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ashborn990\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ashborn990&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashborn990\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Ashborn990&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Ashborn990\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 📫 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/Ashborn990](https://github.com/Ashborn990)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+**Thanks for visiting my profile! Have a great day! 😊**
